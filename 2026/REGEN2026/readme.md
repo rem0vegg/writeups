@@ -1,7 +1,1 @@
-# PETIR Cyber Security Qualification 2026: ramothy
-
-**Name:** Gregorius Ramothy Lumban Raja
-**Major:** Cyber Security
-**Username:** ramothy
-
----
+# PETIR Quals 2026 Writeup: @ramothy
